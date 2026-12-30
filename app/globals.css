@@ -577,6 +577,10 @@ body {
 
 /* Responsive */
 @media (max-width: 768px) {
+  .navbar {
+    position: static;
+  }
+
   .hero {
     height: calc(100svh - 157px);
     min-height: 520px;
