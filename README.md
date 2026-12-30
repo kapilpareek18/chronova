@@ -1,36 +1,142 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Chronova – Luxury Watch E-commerce
+
+Chronova is a full-stack luxury watch e-commerce application designed to provide a modern and responsive online shopping experience. Users can explore watches, create accounts, log in, and manage their shopping carts.
+
+## Live Demo
+
+[Visit Chronova](https://chronova-six.vercel.app)
+
+## GitHub Repository
+
+[View Source Code](https://github.com/kapilpareek18/chronova)
+
+## Features
+
+- Responsive homepage and navigation.
+- Product catalogue with watch listings.
+- User registration and login.
+- Session-based authentication.
+- MongoDB-backed shopping cart.
+- Add products to cart.
+- Increase and decrease product quantities.
+- Remove products from cart.
+- Cart persistence across page refreshes.
+- Responsive interface for desktop and mobile devices.
+
+## Tech Stack
+
+**Frontend**
+- Next.js
+- React
+- JavaScript
+- CSS
+
+**Backend**
+- Next.js API Routes
+- Node.js
+- MongoDB
+- Mongoose
+
+## Project Structure
+
+```text
+Ecommerce/
+├── app/
+│   ├── api/
+│   ├── components/
+│   ├── products/
+│   ├── globals.css
+│   ├── layout.js
+│   └── page.js
+├── public/
+├── scripts/
+├── .gitignore
+├── package.json
+└── README.md
+```
+
+*The structure above is illustrative. Refer to the actual repository for the complete folder layout.*
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js
+- npm
+- MongoDB Atlas account or accessible MongoDB instance
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/kapilpareek18/chronova.git
+cd chronova
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+### Environment Variables
+
+Create a `.env` file in the project root and configure the required variables using your own credentials.
+
+```env
+DATABASE_URL=your_mongodb_connection_string
+MONGODB_DNS_SERVERS=your_dns_servers
+SESSION_SECRET=your_session_secret
+```
+
+Never commit your `.env` file or expose your credentials publicly.
+
+### Run Locally
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Create a production build:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+Start the production server:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
+Chronova is deployed using Vercel.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Live application: https://chronova-six.vercel.app
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Future Improvements
+
+- Payment gateway integration.
+- Product search and filtering.
+- Order management and tracking.
+- Admin dashboard.
+- Improved product recommendations.
+
+## Author
+
+**Kapil Pareek**
+
+GitHub: [@kapilpareek18](https://github.com/kapilpareek18)
+
+---
+
+*Chronova – A modern approach to luxury watch shopping.*
